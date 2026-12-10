@@ -1,0 +1,15 @@
+port_id,region,lat,lon,kind
+P01,AS,9.95,72.9817,commercial
+P02,AS,12.9,72.9815,commercial
+P03,AS,15.4,72.9813,fishing
+P04,AS,18.95,72.9809,commercial
+P05,AS,20.9,72.9807,fishing
+P06,AS,11.0,72.9816,fishing
+R01,AS,16.5,70.8389,offshore_anchorage
+P11,BB,13.1,80.5185,commercial
+P12,BB,17.7,80.5189,commercial
+P13,BB,20.3,80.5192,commercial
+P14,BB,15.6,80.5187,fishing
+P15,BB,10.8,80.5183,fishing
+P16,BB,18.9,80.519,fishing
+R02,BB,14.0,82.914,offshore_anchorage
